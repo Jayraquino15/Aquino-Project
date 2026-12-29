@@ -1,0 +1,201 @@
+🎮 CORE GAMEPLAY
+ Movement system for all entities
+
+ Health system (shared logic for all entities)
+  - [x] Player health
+  - [x] Enemy health
+  - [x] Core health
+
+ Collision-based damage system
+
+ Environmental hazards
+  - Lava
+  - Spikes
+  - Traps
+
+ Friendly NPC logic (optional)
+
+ Timed events or enemy waves
+
+ Boss fights (unique mechanics / large enemies)
+
+ Checkpoint system (optional)
+🔹 Dynamic difficulty adjustment (based on performance)
+🔹 Enemy scaling over time
+
+🧍 PLAYER SYSTEM
+ Respawn system
+
+ Respawn countdown timer
+
+ Temporary invincibility after respawn
+
+ Player attacks (shooting, melee)
+
+ Dash or special ability
+
+ Pickup system (power-ups, health, ammo)
+
+ Leveling/progression (XP)
+
+ Stat upgrade system (attack, defense, speed)
+
+ Weapon/ability switching
+
+ Appearance/skin customization (optional)
+🔹 Perk or skill tree system
+🔹 Movement upgrades (double jump, wall climb)
+
+🧠 ENEMY SYSTEM
+ Movement AI (seek player or core)
+
+ Spawn system (random, wave-based)
+
+ Enemy variety (melee, ranged, fast, tank)
+
+ Attack logic
+
+ Loot drops (coins, XP, power-ups)
+
+ Death effects (particles, sound, flash)
+
+ Memory pooling for performance
+
+ Elite or enhanced variants
+
+ Status effects (poison, slow, stun)
+🔹 Faction system (enemy alliances/conflicts)
+🔹 Boss-specific AI behaviors
+🔹 Enemy behavior states (patrol, aggro, flee)
+
+🏠 CORE STRUCTURE
+ Core takes damage
+
+ Core HP UI
+
+ Game-over condition on core destruction
+
+ Core defense upgrades (optional)
+
+ Automatic defenses (e.g. turrets)
+
+ Healing system (manual or passive)
+
+ Core shield (regen or temporary)
+🔹 Core proximity alerts
+🔹 Enemy prioritization of core vs player
+
+🖥️ UI & VISUALS
+ Player health bar
+
+ Core health display
+
+ Respawn countdown text
+
+ Pause menu
+
+ In-game settings
+
+ Damage feedback (screen shake, red flash)
+
+ UI transitions (fade in/out)
+
+ Loading screen/bar
+
+ Minimap (optional)
+
+ Kill counter / scoreboard
+
+ XP / progression bar
+
+ Visual indicators for invincibility/shield
+
+ Tutorial popups or tooltips (optional)
+🔹 Quest or objective tracker
+🔹 Combo or score multiplier UI
+
+📦 ITEM & DROP SYSTEM
+ Item prefab system
+
+ Random drops from enemies
+
+ Pickup interaction logic
+
+ Pickup notification UI
+
+ Inventory system (optional)
+
+ Consumables (temporary buffs, heals)
+
+ Equippable gear or weapons
+
+ Crafting or upgrade system (optional)
+🔹 Item rarity and tier system
+🔹 Time-limited items or buffs
+
+🧠 MEMORY, SAVE & LOAD
+ Save player data (score, upgrades)
+
+ Load saved data (PlayerPrefs or file)
+
+ Save/load core health & level progress
+
+ Autosave on level completion
+
+ Manual save/load UI
+
+ Cloud save (optional)
+🔹 Profile system (multiple save slots)
+🔹 Save backup/recovery
+
+🧪 TESTING & POLISH
+ Balance (health, damage, speed)
+
+ Debugging tools (damage logs, FPS counter)
+
+ God mode toggle
+
+ Scene restart shortcut
+
+ Developer panel (optional)
+
+ Frame-by-frame step mode
+
+ Test spawner tool
+🔹 Replay or combat log system
+
+🎵 AUDIO SYSTEM
+ Background music
+
+ Sound effects (damage, pickup, spawn, death)
+
+ Mute toggle in settings
+
+ Dynamic music based on intensity
+
+ Audio sliders (music, SFX, master)
+
+ 3D positional audio
+🔹 Audio preview in settings
+🔹 Ambient/environmental sound loops
+
+🎯 GAME STATES & FLOW
+ Main menu
+
+ Win/lose screens
+
+ Level complete transition
+
+ Restart/quit buttons
+
+ Campaign vs arcade mode selection
+
+ Difficulty settings
+
+ Unlockables or progression tree
+
+ Achievements or milestones
+
+ Credits screen
+🔹 New Game+ mode
+🔹 Daily/weekly challenges
